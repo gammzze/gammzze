@@ -19,7 +19,7 @@ Third-year **Information Systems Engineering** student at Kocaeli University, fo
 |---|---|---|
 | **[Slotly](https://github.com/gammzze/slotly)** | Multi-tenant appointment platform with per-business data isolation, policy-based authorization and integration tests | C#, ASP.NET Core, EF Core, SQL Server, Docker |
 | **[Adaptive Traffic Signal Control](https://github.com/serifealeynaon/trafik-sinyal)** | Real-time system that streams SUMO simulation data through Kafka and adapts signal plans at three junctions (team of 2) | Python, SUMO, Kafka, Spark, ClickHouse, Grafana |
-| **[Alice Burada Her Şey Ters](https://github.com/gammzze/alice-burda_hersey_ters)** | Unity game with a NavMesh-based autonomous agent and an NPC powered by a local LLM (team of 2) | Unity, C#, Ollama |
+| **[Alice Burada Her Şey Ters](https://github.com/gammzze/alice-burda_hersey_ters)** | Unity game with AI characters (team of 2). My part: a NavMesh-based autonomous agent driven by a state machine | Unity, C# |
 | **[Financial AI Analysis Assistant](https://github.com/gammzze/finansal-yorumlama-ai)** | Fetches real income statements, computes ratios and answers questions grounded only in that data ([live demo](https://finansal-yorumlama-ai-kstzitmydrofsg2g3ivuxc.streamlit.app)) | Python, pandas, Claude API, Streamlit |
 | **[Kahin](https://github.com/gammzze/oneri_chatbot)** | Mood-based film, music and activity recommender with real movie posters | FastAPI, Claude API, TMDB API |
 | **[Loca](https://github.com/gammzze/loca)** | Event ticketing website with a browser-based admin panel ([live site](https://gammzze.github.io/loca/)) | HTML, CSS, Bootstrap, JavaScript |
@@ -35,7 +35,7 @@ More: [Reminder App](https://github.com/gammzze/reminderapp) (FastAPI + Flutter)
 - **Databases:** SQL Server, ClickHouse
 - **Data science:** pandas, scikit-learn, SHAP, Streamlit
 - **Tools:** Git, GitHub, Docker, Apache Kafka
-- **AI:** Claude API, Ollama, Claude Code
+- **AI:** Claude API, Claude Code
 
 ---
 
